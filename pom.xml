@@ -116,7 +116,7 @@
         <asm.version>9.3</asm.version>
         <aws-java-sdk.version>1.12.347</aws-java-sdk.version>
         <batik.version>1.17</batik.version>
-        <commons-beanutils.version>1.9.4</commons-beanutils.version>
+        <commons-beanutils.version>1.11.0</commons-beanutils.version>
         <commons-codec.version>1.15</commons-codec.version>
         <commons-compress.version>1.26.0</commons-compress.version>
         <commons-fileupload.version>1.5</commons-fileupload.version>
